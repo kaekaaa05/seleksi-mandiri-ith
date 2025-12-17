@@ -1,0 +1,24 @@
+<x-guest-layout no-header>
+    <x-stack class="items-center w-full min-h-full px-3 md:px-0">
+        
+        <x-header-pre-user />
+
+        <x-group class="w-full max-w-3xl py-4 md:min-h-full md:flex-1 md:items-center md:py-12">
+            <x-stack class="w-full gap-4 md:gap-6">
+                <x-page-label text="Proses pendaftaran Anda sedang diproses!" />
+                <x-box-wrapper class="w-full px-5 py-6 rounded-lg md:px-8 md:rounded-xl">
+                    <x-stack class="w-full">
+                        <x-box class="font-semilight">
+                            Pendaftaran Anda sedang diproses oleh panitia PMB.
+                            Cek secara berkala untuk informasi lebih lanjut.
+                        </x-box>
+                        <img
+                            src="{{ asset('images/not-available.svg') }}"
+                            class="w-1/2 py-12 mx-auto opacity-50"
+                        >
+                    </x-stack>
+                </x-box-wrapper>
+            </x-stack>
+        </x-group>
+    </x-stack>
+</x-guest-layout>
